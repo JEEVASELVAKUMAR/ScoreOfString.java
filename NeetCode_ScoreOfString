@@ -1,0 +1,20 @@
+class Solution {
+    public int scoreOfString(String s) {
+int sum =0;
+
+      /*for(int i=0; i<s.length()-1; i++){
+        char ch = s.charAt(i);
+        int ch2 = s.charAt(i + 1);
+        int ascii = (int) ch;
+        int ascii2 = (int) ch2;
+        int diff = Math.abs(ascii - ascii2);
+
+sum+= diff;*/
+
+for(int i=0; i<s.length()-1; i++){
+    int diff = Math.abs(s.charAt(i) - s.charAt(i+1));
+    sum +=diff;
+}
+       return sum;
+    }
+}
